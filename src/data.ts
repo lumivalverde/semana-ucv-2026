@@ -16,9 +16,7 @@ import jorgeBallonImg from './assets/images/speakers/jorge_ballon.webp';
 import leahSacinImg from './assets/images/speakers/leah_sacin.webp';
 import juanchiValenciaImg from './assets/images/speakers/juanchi_valencia.webp';
 import danielMontoyaImg from './assets/images/speakers/daniel_montoya.webp';
-import samanthaSipanImg from './assets/images/speakers/samantha_sipan.webp';
 import karinaDaviranImg from './assets/images/speakers/karina_daviran.webp';
-import jhonCanoImg from './assets/images/speakers/jhon_cano.webp';
 import julianDuqueImg from './assets/images/speakers/julian_duque.webp';
 import yeseniaCiezaImg from './assets/images/speakers/yesenia_cieza.webp';
 import quebuenardoImg from './assets/images/speakers/quebuenardo.webp';
@@ -243,18 +241,6 @@ export const SPEAKERS: Speaker[] = [
     bio: 'Creador de contenido de «Daniel en la Historia». Mantiene una estrecha colaboración con el Comité Peruano Memoria del Mundo de la UNESCO, vinculando la comunicación digital con la difusión de la historia y la memoria documental.'
   },
   {
-    id: 17,
-    name: 'Samantha Sipán',
-    role: 'Comunicación Audiovisual',
-    company: '“Viajando con Samantha”',
-    country: 'Perú',
-    flagEmoji: '🇵🇪',
-    photo: samanthaSipanImg,
-    topic: 'Frente a cámaras: el arte de comunicar y conectar con la audiencia',
-    time: 'Martes 01 Dic. – 11:15 a.m.',
-    bio: 'Conductora de televisión y presentadora de «Viajando con Samantha» y «Sami Magazine». Su trabajo se desarrolla en la conducción y presentación de contenidos audiovisuales para distintas audiencias.'
-  },
-  {
     id: 18,
     name: 'Karina Daviran',
     role: 'Publicidad',
@@ -265,18 +251,6 @@ export const SPEAKERS: Speaker[] = [
     topic: 'Detrás de la pantalla: cómo la publicidad conecta marcas y audiencias',
     time: 'Martes 01 Dic. – 02:10 p.m.',
     bio: 'Directora comercial de Canal Diamante TV. Se desempeña en el ámbito comercial de los medios televisivos, vinculando los espacios y contenidos del canal con las necesidades de marcas y anunciantes.'
-  },
-  {
-    id: 19,
-    name: 'Jhon Cano',
-    role: 'Periodista',
-    company: 'Premium Comunicaciones',
-    country: 'Perú',
-    flagEmoji: '🇵🇪',
-    photo: jhonCanoImg,
-    topic: 'Más allá de las noticias: el poder de las relaciones públicas',
-    time: 'Martes 01 Dic. – 03:10 p.m.',
-    bio: 'Periodista y propietario de Premium Comunicaciones, agencia de relaciones públicas. Su trayectoria reúne el ejercicio periodístico y la gestión de comunicación y relaciones públicas desde el ámbito de agencia.'
   },
   {
     id: 20,
@@ -545,27 +519,11 @@ export const AGENDA_DATA: Record<number, AgendaItem[]> = {
       type: 'Ponencia'
     },
     {
-      id: 'd2-2',
-      time: '11:15 a.m.',
-      title: 'Frente a cámaras: el arte de comunicar y conectar con la audiencia',
-      speaker: 'Samantha Sipán',
-      location: 'Google Lab',
-      type: 'Ponencia'
-    },
-    {
       id: 'd2-3',
       time: '02:10 p.m.',
       title: 'Detrás de la pantalla: cómo la publicidad conecta marcas y audiencias',
       speaker: 'Karina Daviran',
       location: 'CPA - Centro de Producción Audiovisual',
-      type: 'Ponencia'
-    },
-    {
-      id: 'd2-4',
-      time: '03:10 p.m.',
-      title: 'Más allá de las noticias: el poder de las relaciones públicas',
-      speaker: 'Jhon Cano',
-      location: 'Google Lab',
       type: 'Ponencia'
     },
     {
@@ -733,6 +691,22 @@ export const AGENDA_DATA: Record<number, AgendaItem[]> = {
       speaker: 'Raquel Arrunátegui',
       location: 'Salón 205 - Pabellón A',
       type: 'Ponencia'
+    },
+    {
+      id: 'd5-2',
+      time: '10:00 a.m.',
+      title: 'Edición de alto impacto: Cómo dominar el ritmo, los efectos y el sonido para elevar cualquier pieza audiovisual',
+      speaker: 'Luis Fernando Ramos',
+      location: 'CPA',
+      type: 'Ponencia'
+    },
+    {
+      id: 'd5-3',
+      time: '10:00 a.m.',
+      title: 'Feria de ComunicAcción',
+      speaker: 'Escuela Profesional de Ciencias de la Comunicación',
+      location: 'Auditorio Caynas',
+      type: 'Actividad académica'
     }
   ],
   6: [

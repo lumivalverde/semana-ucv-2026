@@ -7,7 +7,7 @@ import sergioAlvaradoImg from './assets/images/speakers/sergio_alvarado.png';
 import jesusPortuguezImg from './assets/images/speakers/jesus_portuguez.jpg';
 import pabloVasquezImg from './assets/images/speakers/pablo_vasquez.jpg';
 import armandoAvalosImg from './assets/images/speakers/armando_avalos.png';
-import everMonteroImg from './assets/images/speakers/ever_montero.png';
+import everMonteroImg from './assets/images/speakers/ever_montero.webp';
 import joseChemoGuerreroImg from './assets/images/speakers/jose_chemo_guerrero.jpg';
 import sergioMejiaImg from './assets/images/speakers/sergio_mejia.webp';
 import jorgeCalmetImg from './assets/images/speakers/jorge_calmet.webp';
@@ -712,7 +712,7 @@ export const AGENDA_DATA: Record<number, AgendaItem[]> = {
   6: [
     {
       id: 'd6-1',
-      time: 'Por confirmar',
+      time: '08:30 a.m.',
       title: 'Campeonato deportivo de fútbol y vóley',
       speaker: 'COM360',
       location: 'UCV (Campo San Andrés)',

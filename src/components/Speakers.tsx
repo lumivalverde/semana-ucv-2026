@@ -94,10 +94,8 @@ export const Speakers: React.FC = () => {
                                 ? 'w-full -mt-[49px] h-[306px] object-top'
                                 : speaker.id === 7
                                   ? 'w-full -mt-[50px] h-[305px] object-top'
-                                  : speaker.id === 8
-                                    ? 'w-full -mt-[32px] h-[289px] object-top'
-                                    : speaker.id === 9
-                                      ? 'w-full -mt-[25px] mb-0 h-[281px] object-top'
+                                  : speaker.id === 9
+                                    ? 'w-full -mt-[25px] mb-0 h-[281px] object-top'
                                       : speaker.id === 10
                                         ? 'w-full -mt-[70px] h-[326px] object-top'
                                         : speaker.id === 11 || speaker.id === 13

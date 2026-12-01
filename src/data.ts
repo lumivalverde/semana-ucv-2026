@@ -465,7 +465,7 @@ export const AGENDA_DATA: Record<number, AgendaItem[]> = {
       time: '10:00 a.m.',
       title: 'El mundo profesional actual: retos, oportunidades y aprendizajes',
       speaker: 'Sergio Mejía',
-      location: 'Sala de audiencias de la EP Derecho',
+      location: 'Salón Pabellón E',
       type: 'Conferencia'
     },
     {
@@ -515,7 +515,7 @@ export const AGENDA_DATA: Record<number, AgendaItem[]> = {
       time: '10:15 a.m.',
       title: 'La historia también se comunica: contando el pasado en la era digital',
       speaker: 'Daniel Montoya',
-      location: 'Sala de audiencias de la EP Derecho',
+      location: 'Auditorio Caynas',
       type: 'Ponencia'
     },
     {
